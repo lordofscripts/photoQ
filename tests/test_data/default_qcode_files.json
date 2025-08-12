@@ -1,0 +1,305 @@
+{
+	"version": "1.0",
+	"description": "PhotoQ Photo Classification Hierarchy",
+	"sources": {
+		"AI": "A",
+		"Camera": "C",
+		"Drone": "D",
+		"Medical": "M",
+		"None": "X",
+		"Phone": "P",
+		"Scanner": "S"
+	},
+	"modifiers": {
+		"Event": "E",
+		"Holiday": "H",
+		"None": "X",
+		"Place": "P",
+		"Sensitive": "S",
+		"Trip": "T"
+	},
+	"extras": {
+		"Auto": "A",
+		"Day": "D",
+		"Night": "N",
+		"None": "X"
+	},
+	"categories": [
+		{
+			"name": "Unclassified",
+			"id": "X",
+			"subcategories": [
+				{
+					"name": "None",
+					"id": "X"
+				}
+			]
+		},
+		{
+			"name": "Document",
+			"id": "D",
+			"subcategories": [
+				{
+					"name": "Identification",
+					"id": "I"
+				},
+				{
+					"name": "Other",
+					"id": "O"
+				},
+				{
+					"name": "Legal",
+					"id": "L"
+				},
+				{
+					"name": "Warranty",
+					"id": "W"
+				}
+			]
+		},
+		{
+			"name": "Photography",
+			"id": "L",
+			"subcategories": [
+				{
+					"name": "Urban",
+					"id": "U"
+				},
+				{
+					"name": "Abstract",
+					"id": "A"
+				},
+				{
+					"name": "Road",
+					"id": "R"
+				}
+			]
+		},
+		{
+			"name": "Nature",
+			"id": "N",
+			"subcategories": [
+				{
+					"name": "Other",
+					"id": "O"
+				},
+				{
+					"name": "Animals",
+					"id": "A",
+					"variants": [
+						{
+							"name": "Birds",
+							"id": "1"
+						},
+						{
+							"name": "Terrestrial",
+							"id": "2"
+						},
+						{
+							"name": "Acquatic",
+							"id": "3"
+						}
+					]
+				},
+				{
+					"name": "Plants",
+					"id": "P",
+					"variants": [
+						{
+							"name": "Flowers",
+							"id": "1"
+						},
+						{
+							"name": "Trees",
+							"id": "2"
+						},
+						{
+							"name": "Fruits \u0026 Vegetables",
+							"id": "3"
+						}
+					]
+				},
+				{
+					"name": "Mountain/Forest",
+					"id": "M"
+				},
+				{
+					"name": "Desert",
+					"id": "D"
+				},
+				{
+					"name": "Beach/Sea",
+					"id": "S"
+				}
+			]
+		},
+		{
+			"name": "People",
+			"id": "P",
+			"subcategories": [
+				{
+					"name": "Strangers/Candid",
+					"id": "C"
+				},
+				{
+					"name": "Myself",
+					"id": "M",
+					"variants": [
+						{
+							"name": "Portraits",
+							"id": "1"
+						},
+						{
+							"name": "General",
+							"id": "2"
+						},
+						{
+							"name": "Body Parts",
+							"id": "3"
+						}
+					]
+				},
+				{
+					"name": "Family",
+					"id": "F",
+					"variants": [
+						{
+							"name": "Immediate Family",
+							"id": "1"
+						},
+						{
+							"name": "Extended Family",
+							"id": "2"
+						}
+					]
+				},
+				{
+					"name": "Friends and Acquaintances",
+					"id": "A",
+					"variants": [
+						{
+							"name": "Friends",
+							"id": "1"
+						},
+						{
+							"name": "Acquaintances",
+							"id": "2"
+						},
+						{
+							"name": "Colleagues",
+							"id": "3"
+						}
+					]
+				},
+				{
+					"name": "Former Relationships",
+					"id": "R"
+				}
+			]
+		},
+		{
+			"name": "Things",
+			"id": "T",
+			"subcategories": [
+				{
+					"name": "Other",
+					"id": "O"
+				},
+				{
+					"name": "Vehicles",
+					"id": "V"
+				},
+				{
+					"name": "Equipment/Devices",
+					"id": "E"
+				}
+			]
+		},
+		{
+			"name": "Abstract",
+			"id": "A",
+			"subcategories": [
+				{
+					"name": "Pattern",
+					"id": "P"
+				},
+				{
+					"name": "Macro",
+					"id": "M"
+				},
+				{
+					"name": "None",
+					"id": "N"
+				}
+			]
+		},
+		{
+			"name": "Evidence",
+			"id": "E",
+			"subcategories": [
+				{
+					"name": "Other",
+					"id": "O"
+				},
+				{
+					"name": "Work Done",
+					"id": "W"
+				},
+				{
+					"name": "Damages",
+					"id": "D"
+				}
+			]
+		},
+		{
+			"name": "Food and Drinks",
+			"id": "F",
+			"subcategories": [
+				{
+					"name": "None",
+					"id": "X"
+				}
+			]
+		},
+		{
+			"name": "Graphics",
+			"id": "G",
+			"subcategories": [
+				{
+					"name": "Social Network",
+					"id": "S"
+				},
+				{
+					"name": "Other",
+					"id": "O"
+				},
+				{
+					"name": "Logos",
+					"id": "L"
+				},
+				{
+					"name": "Drawings",
+					"id": "D"
+				}
+			]
+		},
+		{
+			"name": "Health",
+			"id": "H",
+			"subcategories": [
+				{
+					"name": "Body",
+					"id": "C"
+				},
+				{
+					"name": "Other",
+					"id": "A"
+				},
+				{
+					"name": "Health Document",
+					"id": "B"
+				}
+			]
+		}
+	]
+}
